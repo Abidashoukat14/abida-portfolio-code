@@ -262,13 +262,13 @@ body.pre-enter .hero-photo{opacity:0;transform:translateX(-50%) translateY(52px)
 
 /* CSS laptop mockup */
 .laptop{--a:#e8261c;max-width:640px;margin:0 auto;width:100%}
-.lap-screen{background:#0a0a0c;border:1px solid #33333a;border-radius:14px 14px 4px 4px;
+.lap-screen{background:#ffffff;border:1px solid #d9d9de;border-radius:14px 14px 4px 4px;
   padding:10px 10px 0;box-shadow:0 34px 70px rgba(0,0,0,.75)}
-.lap-ui{background:#101014;border-radius:8px 8px 0 0;overflow:hidden;aspect-ratio:16/10;display:flex;flex-direction:column}
-.lap-bar{display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid #222229}
-.lap-bar i{width:8px;height:8px;border-radius:50%;background:#33333c}
+.lap-ui{background:#ffffff;border-radius:8px 8px 0 0;overflow:hidden;aspect-ratio:16/10;display:flex;flex-direction:column}
+.lap-bar{display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid #e8e8ec;background:#f7f7f9}
+.lap-bar i{width:8px;height:8px;border-radius:50%;background:#c9c9cf}
 .lap-bar i:first-child{background:var(--a)}
-.lap-url{margin-left:10px;height:14px;flex:0 1 46%;border-radius:7px;background:#1b1b21}
+.lap-url{margin-left:10px;height:14px;flex:0 1 46%;border-radius:7px;background:#e8e8ec}
 .lap-shot{flex:1;min-height:0;width:100%;height:100%;object-fit:cover;object-position:top center}
 .lap-body{flex:1;display:grid;grid-template-columns:21% 1fr;min-height:0}
 .lap-side{border-right:1px solid #222229;padding:14px 10px;display:flex;flex-direction:column;gap:9px}
@@ -981,26 +981,32 @@ var projects = [
   {n:"01",cat:"Web App",a:"Plan A",b:"Vacation",tag:"Trip planning, built as a product.",
    desc:"A vacation planning project from Abida's GitHub, built to turn trip ideas into a clear plan.",
    accent:"#e8261c",kind:"list",rows:[70,88,58,76],
+   img:"project-images/planavacation.jpg",alt:"Plan A Vacation landing page",
    url:"https://github.com/Abidashoukat14/planAVacation"},
   {n:"02",cat:"Health App",a:"Medical",b:"Care App",tag:"Care, organised in one app.",
    desc:"A medical care application project, part of her work building useful software for real needs.",
    accent:"#ff2d2d",kind:"grid",
+   img:"project-images/medicalcare.jpg",alt:"MedicalCare App landing page",
    url:"https://github.com/Abidashoukat14/MedicalCare-App"},
   {n:"03",cat:"Generative AI",a:"AI Quiz",b:"Generator",tag:"Quizzes generated with AI.",
    desc:"An AI-powered quiz generator, built with generative AI and prompt engineering.",
    accent:"#e8261c",kind:"list",rows:[76,60,84,66],
+   img:"project-images/ai-quiz.jpg",alt:"AI Quiz Generator landing page",
    url:"https://github.com/Abidashoukat14/AI-Quiz-Generator"},
   {n:"04",cat:"Generative AI",a:"AI Melody",b:"Maker",tag:"Music ideas from a prompt.",
    desc:"An AI melody maker that turns prompts into musical ideas, exploring what generative AI can create.",
    accent:"#ff2d2d",kind:"chart",bars:[22,30,26,44,38,72,96],
+   img:"project-images/ai-melody.jpg",alt:"AI Melody Maker landing page",
    url:"https://github.com/Abidashoukat14/AI-Melody-Maker"},
   {n:"05",cat:"Web System",a:"Hospital",b:"Management",tag:"One website for a hospital.",
    desc:"A hospital management website, a full-stack system for organising hospital work online.",
    accent:"#e8261c",kind:"list",rows:[82,64,74,56],
+   img:"project-images/hospital.jpg",alt:"Hospital Management Website landing page",
    url:"https://github.com/Abidashoukat14/Hospital-Management-Website"},
   {n:"06",cat:"Machine Learning",a:"Traffic Density",b:"Analyzer",tag:"Reading the road with data.",
    desc:"A traffic density analyzer, applying machine learning and data analysis to traffic.",
    accent:"#ff2d2d",kind:"chart",bars:[30,44,38,58,50,80,92],
+   img:"project-images/traffic.jpg",alt:"Traffic Density Analyzer landing page",
    url:"https://github.com/Abidashoukat14/Traffic-Density-Analyzer"}
 ];
 function laptopHTML(p){
