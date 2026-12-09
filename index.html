@@ -192,9 +192,8 @@ body.pre-enter .hero-photo{opacity:0;transform:translateX(-50%) translateY(52px)
 /* ---------- stack chips ---------- */
 #stack{padding:clamp(28px,4vw,48px) 0}
 #stack .label{padding:0 clamp(18px,4vw,56px);display:block;margin-bottom:30px}
-.marquee{overflow:hidden;padding:6px 0;
-  
-  width:max-content;animation:mq 52s linear infinite;will-change:transform}
+.marquee{overflow:hidden;padding:6px 0}
+.mq-track{display:flex;width:max-content;animation:mq 52s linear infinite;will-change:transform}
 .marquee:nth-of-type(3) .mq-track{animation-duration:62s}
 .marquee:nth-of-type(4) .mq-track{animation-duration:56s}
 .marquee.rev .mq-track{animation-direction:reverse}
